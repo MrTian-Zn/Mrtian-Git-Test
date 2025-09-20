@@ -8,7 +8,6 @@ hello git
 hello git 
 hello git 
 hello git 
-hello git 
-hello git 
-hello git 
 hello git2
+hello git2 hot -fix
+hello git3 hot fit
