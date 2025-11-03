@@ -6,3 +6,5 @@ hello git3 hot fit sdfsdf
 hello github push 
 test update
 update
+
+try git idea
